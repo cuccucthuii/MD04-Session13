@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.rikkei.course.controller.CourseControllerSecurityTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-25T04:52:48" hostname="MacBook-Air-cua-Phan.local" time="0.471">
+  <properties/>
+  <testcase name="shouldAllowInstructorToCreateCourse()" classname="com.rikkei.course.controller.CourseControllerSecurityTest" time="0.457"/>
+  <testcase name="shouldAllowStudentToViewCourses()" classname="com.rikkei.course.controller.CourseControllerSecurityTest" time="0.005"/>
+  <testcase name="shouldRejectStudentWhenCreatingCourse()" classname="com.rikkei.course.controller.CourseControllerSecurityTest" time="0.005"/>
+  <testcase name="shouldReturnUnauthorizedWhenRoleHeaderIsMissing()" classname="com.rikkei.course.controller.CourseControllerSecurityTest" time="0.002"/>
+  <system-out><![CDATA[11:52:47.953 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.rikkei.course.controller.CourseControllerSecurityTest]: CourseControllerSecurityTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:52:48.010 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.rikkei.course.CourseServiceApplication for test class com.rikkei.course.controller.CourseControllerSecurityTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.5)
+
+2026-05-25T11:52:48.186+07:00  INFO 5976 --- [course-service] [    Test worker] c.r.c.c.CourseControllerSecurityTest     : Starting CourseControllerSecurityTest using Java 21.0.8 with PID 5976 (started by phankien in /Users/phankien/Documents/RikkeiAcademy/Microservice/BT/Session13/course-service)
+2026-05-25T11:52:48.187+07:00  INFO 5976 --- [course-service] [    Test worker] c.r.c.c.CourseControllerSecurityTest     : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T11:52:48.575+07:00  WARN 5976 --- [course-service] [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: db8c7215-b4a8-42c6-8378-1ea23d50e0c4
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-25T11:52:48.586+07:00  INFO 5976 --- [course-service] [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-25T11:52:48.892+07:00  INFO 5976 --- [course-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-05-25T11:52:48.892+07:00  INFO 5976 --- [course-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-05-25T11:52:48.892+07:00  INFO 5976 --- [course-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-05-25T11:52:48.909+07:00  INFO 5976 --- [course-service] [    Test worker] c.r.c.c.CourseControllerSecurityTest     : Started CourseControllerSecurityTest in 0.841 seconds (process running for 1.313)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/private/var/folders/c2/v5qpw8p17lb_4fbcs_b2yscr0000gn/T/cursor-sandbox-cache/3d387acbba58ad7fdd02c486ac401b92/gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.15.11/a38b16385e867f59a641330f0362ebe742788ed8/byte-buddy-agent-1.15.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

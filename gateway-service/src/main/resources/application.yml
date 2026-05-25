@@ -13,9 +13,13 @@ spring:
             - Path=/identity/**
           filters:
             - StripPrefix=1
-        - id: product-service
-          uri: http://localhost:8080
+        - id: course-service
+          uri: ${app.services.course-service-url}
           predicates:
-            - Path=/product/**
-          filters:
-            - StripPrefix=1
+            - Path=/api/courses,/api/courses/**
+
+app:
+  jwt:
+    secret: "vS6K5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2z"
+  services:
+    course-service-url: http://localhost:8082

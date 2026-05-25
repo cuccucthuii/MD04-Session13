@@ -40,7 +40,7 @@ class JwtUtilTest {
 
         assertThat(claims.getSubject()).isEqualTo("alice");
         assertThat(claims.getId()).isNotBlank();
-        assertThat(claims.get("roles", String.class)).isEqualTo("ADMIN");
+        assertThat(claims.get("role", String.class)).isEqualTo("ADMIN");
         assertThat(claims.getExpiration()).isAfter(claims.getIssuedAt());
     }
 }

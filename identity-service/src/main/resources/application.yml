@@ -1,6 +1,10 @@
 spring:
   application:
     name: identity-service
+  data:
+    redis:
+      host: localhost
+      port: 6379
   sql:
     init:
       mode: always
@@ -21,5 +25,8 @@ spring:
 server:
   port: 8080
 
-jwt-secret: "RikkeiAcademyMicroserviceJWTSecretKey256!"
-jwt-expiration: 3600000
+app:
+  jwt:
+    secret: "vS6K5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2z"
+    access-token-expiration: 900000
+    refresh-token-expiration: 604800000

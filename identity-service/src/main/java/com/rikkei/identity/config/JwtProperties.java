@@ -2,9 +2,10 @@ package com.rikkei.identity.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
-@ConfigurationProperties
+@ConfigurationProperties(prefix = "app.jwt")
 public record JwtProperties(
-        String jwtSecret,
-        long jwtExpiration
+        String secret,
+        long accessTokenExpiration,
+        long refreshTokenExpiration
 ) {
 }

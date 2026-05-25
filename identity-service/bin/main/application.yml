@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: identity-service
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mic_session13db?currentSchema=identity_db
+    username: postgres
+    password: "000000"
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        default_schema: identity_db
+    show-sql: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: "vS6K5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2zB4xR9mQ3pL1wT7yC5vH8N2z"
+    access-token-expiration: 900000
+    refresh-token-expiration: 604800000
